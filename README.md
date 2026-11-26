@@ -123,8 +123,6 @@ Perceba que a busca pelo valor do threashold é efetuada sem olhar o conjunto de
 
 O SHAP mostra o quanto cada variável empurrou uma transação para a categoria "fraude" ou para a categoria "normal". Ele é calculado para o XGBoost em uma amostra de 200 transações do teste, depois de aplicar o mesmo scaler com que o modelo foi treinado. A importância das variáveis do Random Forest também é apresentada.
 
-> **TODO (depois de rodar o notebook):** resuma as principais variáveis do ranking SHAP impresso na seção 6b e dos gráficos abaixo, e diga se concordam com a importância do Random Forest.
-
 ![SHAP - barras](figures/shap_bar.png)
 
 ![SHAP - beeswarm](figures/shap_beeswarm.png)
