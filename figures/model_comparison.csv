@@ -1,0 +1,4 @@
+Model,Recall (fraud),Precision (fraud),F1 (fraud)
+XGBoost,0.8367,0.8817,0.8586
+Random Forest,0.7449,0.9605,0.8391
+Logistic Regression,0.6531,0.8312,0.7314

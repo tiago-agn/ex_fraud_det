@@ -1,0 +1,6 @@
+Model,Recall (fraud),Precision (fraud),F1 (fraud)
+"RF (GridSearch, thr=0.3)",0.8776,0.5513,0.6772
+"RF (GridSearch, auto thr=0.374)",0.8469,0.664,0.7444
+XGBoost,0.8367,0.8817,0.8586
+Random Forest,0.7449,0.9605,0.8391
+Logistic Regression,0.6531,0.8312,0.7314
